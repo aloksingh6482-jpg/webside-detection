@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deep Scan Any Domain</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <h2>DeepScan</h2>
+    <button class="btn download">Download Extension</button>
+</header>
+
+<form action="/" method="post">
+<section class="hero">
+    <h1>DEEP SCAN ANY DOMAIN</h1>
+
+    <div class="search-box">
+        <!-- ✅ FIXED INPUT -->
+        <input type="text"
+               name="url"
+               id="url"
+               placeholder="Enter Domain to Deep Scan..."
+               required>
+
+        <!-- ✅ FIXED BUTTON -->
+        <button class="btn analyze" type="submit">
+            ANALYZE NOW
+        </button>
+    </div>
+</section>
+</form>
+
+<!-- ✅ RESULT SHOW AREA -->
+{% if predict %}
+<div style="
+    text-align:center;
+    margin-top:25px;
+    font-size:22px;
+    font-weight:bold;
+">
+    {{ predict }}
+</div>
+{% endif %}
+
+<section class="cards">
+    <div class="card">
+        <h3>TECH STACK</h3>
+        <p>Identify CMS & Frameworks</p>
+    </div>
+
+    <div class="card">
+        <h3>INFRASTRUCTURE</h3>
+        <p>Find Hosting & DNS</p>
+    </div>
+
+    <div class="card">
+        <h3>SECURITY</h3>
+        <p>Check SSL & Headers</p>
+    </div>
+</section>
+
+<section class="how-it-works">
+    <h2>HOW IT WORKS</h2>
+    <div class="steps">
+        <div class="step">1. Enter URL</div>
+        <div class="step">2. We Analyze</div>
+        <div class="step">3. See Report</div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 DeepScan | Cyber Security Tool</p>
+</footer>
+
+</body>
+</html>
